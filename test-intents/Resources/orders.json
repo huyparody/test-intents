@@ -1,0 +1,31 @@
+[
+  {
+    "id": "o-9001",
+    "reference": "VRY-8842013",
+    "placedAt": "2026-08-02T10:24:00Z",
+    "status": "Out for delivery",
+    "items": [
+      { "productID": "p-1005", "name": "Ninja Air Fryer Max", "quantity": 1, "price": 149.99 },
+      { "productID": "p-1010", "name": "LEGO Technic Race Car", "quantity": 2, "price": 39.99 }
+    ]
+  },
+  {
+    "id": "o-9002",
+    "reference": "VRY-8791544",
+    "placedAt": "2026-07-19T16:05:00Z",
+    "status": "Delivered",
+    "items": [
+      { "productID": "p-1002", "name": "Adidas Originals Hoodie", "quantity": 1, "price": 54.0 }
+    ]
+  },
+  {
+    "id": "o-9003",
+    "reference": "VRY-8710097",
+    "placedAt": "2026-06-28T09:41:00Z",
+    "status": "Delivered",
+    "items": [
+      { "productID": "p-1004", "name": "Samsung 55\" QLED 4K Smart TV", "quantity": 1, "price": 649.0 },
+      { "productID": "p-1006", "name": "Apple AirPods Pro", "quantity": 1, "price": 229.0 }
+    ]
+  }
+]
